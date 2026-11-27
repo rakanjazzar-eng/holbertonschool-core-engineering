@@ -13,7 +13,7 @@ async def connection_handler(websocket):
 
 async def main():
     """Start the server and run forever."""
-    async with websockets.serve(connection_handler, "localhost", 8765):
+    async with websockets.serve(connection_handler, "127.0.0.1", 8765):
         await asyncio.Future()
 
 
